@@ -1,0 +1,23 @@
+[
+  {
+    "college": "AIIMS Delhi",
+    "type": "Government",
+    "state": "Delhi",
+    "category": "General",
+    "cutoff_rank": 55
+  },
+  {
+    "college": "Grant Medical College",
+    "type": "Government",
+    "state": "Maharashtra",
+    "category": "OBC",
+    "cutoff_rank": 4500
+  },
+  {
+    "college": "DY Patil Medical College",
+    "type": "Private",
+    "state": "Maharashtra",
+    "category": "OBC",
+    "cutoff_rank": 120000
+  }
+]
